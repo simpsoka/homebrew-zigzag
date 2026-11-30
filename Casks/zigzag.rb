@@ -1,6 +1,6 @@
 cask "zigzag" do
-  version "0.1.14"
-  sha256 "64fd92a9ccf53e588f6a6cfd48518d9d3cbdf9bb80db40e94cb9db13ad63c977"
+  version "0.1.15"
+  sha256 "c317e5435133caba834474d5aeb15ba3d67d2ecef0cb8bddad620b88ec530fc3"
 
   url "https://github.com/simpsoka/zigzag/releases/download/v#{version}/ZigZag-#{version}.dmg"
   name "ZigZag"
@@ -18,6 +18,9 @@ cask "zigzag" do
   depends_on :macos
 
   app "ZigZag.app"
+
+  # The version before the last in-app update, kept to go back to.
+  uninstall delete: "#{appdir}/.ZigZag-previous"
 
   zap trash: "~/Library/Application Support/ZigZag"
 end
