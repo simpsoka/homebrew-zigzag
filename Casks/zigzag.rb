@@ -1,6 +1,6 @@
 cask "zigzag" do
-  version "0.1.20"
-  sha256 "587d65d2f6546d18de46f9c9acf71102c3de2826fa14a05826000dbe0eeac5e2"
+  version "0.1.21"
+  sha256 "d868f74b71b2e49424c4337e9be7c3b8287eafe7e90527b61aabcd91da73756d"
 
   url "https://github.com/simpsoka/zigzag/releases/download/v#{version}/ZigZag-#{version}.dmg"
   name "ZigZag"
